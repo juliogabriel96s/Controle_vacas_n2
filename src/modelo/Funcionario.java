@@ -5,7 +5,7 @@ public class Funcionario extends Pessoa {
     private String cargo;
 
     public Funcionario(int id, String nome, String email, String cpf, String cargo) {
-        super(id, nome, email);
+        super(nome, email);
         this.cpf = cpf;
         this.cargo = cargo;
     }

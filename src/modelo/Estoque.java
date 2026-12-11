@@ -35,13 +35,13 @@ public class Estoque {
 
     public void registrarVenda(Vendas venda) {
 
-        if (venda.getQtdLitros() > litros) {
+        if (venda.getLitros() > litros) {
             throw new IllegalArgumentException(
                     "Não existe leite suficiente no estoque!"
             );
         }
 
-        litros -= venda.getQtdLitros();
+        litros -= venda.getLitros();
 
         System.out.println("Estoque atualizado!");
     }

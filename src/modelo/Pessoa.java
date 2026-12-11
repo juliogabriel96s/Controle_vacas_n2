@@ -7,11 +7,17 @@ public abstract class Pessoa {
 
     public Pessoa(){}
 
-    public Pessoa(int id, String nome, String email) {
-        this.id = id;
+    public Pessoa(  String nome, String email) {
         this.nome = nome;
         this.email = email;
     }
+
+    public Pessoa( int id, String nome, String email) {
+        this.nome = nome;
+        this.email = email;
+    }
+
+
 
     public int getId() {
         return id;
